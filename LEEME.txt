@@ -1,0 +1,47 @@
+BIS – App de toma de datos para proyectos de centralización de vacío
+=====================================================================
+
+Esta carpeta es la app completa. No depende de Claude ni de ningún servidor:
+basta con alojarla en cualquier web con https.
+
+1. PUBLICARLA (gratis, unos 5 minutos)
+--------------------------------------
+Opción fácil – Netlify:
+  1. Crea una cuenta gratuita en https://www.netlify.com
+  2. En el panel, elige "Add new site" > "Deploy manually".
+  3. Arrastra ESTA CARPETA (la que contiene index.html) a la ventana.
+  4. Netlify te da un enlace del tipo https://nombre.netlify.app
+     (puedes cambiar el nombre en "Site configuration").
+Otras opciones válidas: GitHub Pages, Vercel o el propio servidor web de Becker.
+
+2. INSTALARLA EN EL MÓVIL O LA TABLET
+-------------------------------------
+  - Android (Chrome): abre el enlace y pulsa "Instalar app"
+    (o menú ⋮ > "Añadir a pantalla de inicio").
+  - iPhone/iPad (Safari): abre el enlace, pulsa Compartir ⬆ y
+    "Añadir a pantalla de inicio".
+Después funciona sin cobertura. Los proyectos se guardan en el dispositivo
+hasta que el comercial los borra.
+
+3. ENVÍO DE LOS DATOS
+---------------------
+Al final del cuestionario, "Preparar archivos" genera:
+  Cliente_fecha/
+    Cliente_fecha_Termoformadoras.pdf
+    Cliente_fecha_Envasadoras_campana.pdf
+    Planos/        (fotos o PDF de los planos)
+    Fotos/         (hasta 5 fotos)
+    Comentarios/   (PDF con los comentarios)
+  - "Guardar en OneDrive": comparte el ZIP con esa estructura de carpetas.
+    (En algunos Android, Chrome no permite compartir ZIP: en ese caso se
+    descarga y se sube desde la app de OneDrive.)
+  - "Enviar por correo": comparte los archivos y copia al portapapeles
+    los destinatarios (e-mail del comercial + martinez@becker-iberica.com).
+
+4. CAMBIAR TEXTOS O PREGUNTAS
+-----------------------------
+  - Textos, traducciones y ayudas: archivo i18n.js
+  - Preguntas de cada cuestionario: bloque SCHEMA al principio de app.js
+  - Imágenes de ayuda: carpeta img/help
+IMPORTANTE: después de cualquier cambio, sube el número de VERSION en sw.js
+(por ejemplo 'bis-survey-v2') para que los móviles se actualicen.
